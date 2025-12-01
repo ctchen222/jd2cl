@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "JD-to-CL",
+  "version": "1.0",
+  "description": "Generate a cover letter from a 104 job description.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "*://*.104.com.tw/*",
+    "https://api.anthropic.com/*"
+  ],
+      "action": {
+        "default_popup": "popup.html"
+    }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "jd-to-cl",
+  "version": "1.0.0",
+  "description": "A Chrome extension to generate a cover letter from a 104 job description using an LLM.",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0"
+  }
+}

@@ -1,0 +1,19 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background Paper -->
+    <path d="M24 8H92.6863L112 27.3137V120H24V8Z" fill="#E0E7FF"/>
+    
+    <!-- Folded Corner -->
+    <path d="M92.6863 8L112 27.3137H92.6863V8Z" fill="#C7D2FE"/>
+    
+    <!-- Main rectangle stroke -->
+    <path d="M24 8H92.6863L112 27.3137V120H24V8Z" stroke="#4338CA" stroke-width="4"/>
+    
+    <!-- Fold line -->
+    <line x1="92.5" y1="8" x2="92.5" y2="27.5" stroke="#4338CA" stroke-width="4"/>
+    <line x1="92.5" y1="27.5" x2="112" y2="27.5" stroke="#4338CA" stroke-width="4"/>
+    
+    <!-- Text "CL" -->
+    <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#4338CA">
+        CL
+    </text>
+</svg>

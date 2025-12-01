@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>JD-to-CL</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+	<div class="container">
+		<h1>JD-to-CL</h1>
+		<div class="section api-section">
+			<h2>Claude API Key</h2>
+			<p class="description">Enter your API key to enable LLM-powered generation. Your key is stored locally.</p>
+			<input type="password" id="apiKey" placeholder="Enter your Claude API Key">
+			<button id="saveApiKey">Save Key</button>
+			<p class="description get-key-link">Don't have a key? <a href="https://console.anthropic.com/dashboard"
+					target="_blank">Get one from the Anthropic Console</a>.</p>
+		</div>
+		<div class="section">
+			<h2>Cover Letter Template</h2>
+			<p class="description">Enter your template below. Use <code>[JD]</code> for the job description and <code>[COMPANY_NAME]</code> for the company name.</p>
+			<textarea id="template" rows="10"
+				placeholder="e.g., Dear Hiring Manager, I am writing to express my interest in the position. The job description mentions [JD], and I believe my skills are a great match."></textarea>
+			<button id="saveTemplate">Save Template</button>
+		</div>
+		<details class="section advanced-settings">
+			<summary>Advanced Settings</summary>
+			<h2>Custom System Prompt (Optional)</h2>
+			<p class="description">Override the default system prompt. If left empty, the default prompt will be used.</p>
+			<textarea id="customSystemPrompt" rows="8"></textarea>
+			<button id="saveSystemPrompt">Save System Prompt</button>
+		</details>
+		<div class="section">
+			<button id="generate">Generate Cover Letter</button>
+		</div>
+		<div class="section">
+			<h2>Generated Cover Letter</h2>
+			<textarea id="result" rows="10" readonly></textarea>
+			<button id="copy">Copy to Clipboard</button>
+		</div>
+	</div>
+	<script src="popup.js"></script>
+</body>
+
+</html>
